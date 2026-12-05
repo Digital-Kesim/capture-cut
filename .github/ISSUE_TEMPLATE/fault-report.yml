@@ -1,0 +1,39 @@
+name: Fault report / Fehlerbericht
+description: Something does not work / Etwas klappt nicht
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! In the program, **Settings → Create fault report …** writes a text file with version, system and log – please attach it below.
+        Danke! Im Programm schreibt **Einstellungen → Fehlerbericht erstellen …** eine Textdatei mit Version, System und Protokoll – bitte unten anhängen.
+
+        **Public:** everything here can be read by anyone. Leave out names, places and pictures of people – or send the report privately to support@digital-kesim.com.
+        **Öffentlich:** Alles hier kann jeder lesen. Namen, Orte und Bilder von Personen weglassen – oder den Bericht privat an support@digital-kesim.com schicken.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Was ist passiert?
+      description: What did you do, what did you expect, what came instead? / Was hast du gemacht, was erwartet, was kam stattdessen?
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device / Gerät
+      description: e.g. ADVC-300, camcorder model – or "files only" / z. B. ADVC-300, Camcorder-Modell – oder „nur Dateien“
+  - type: textarea
+    id: report
+    attributes:
+      label: Fault report file / Datei des Fehlerberichts
+      description: Drag the file here / Datei hierher ziehen
