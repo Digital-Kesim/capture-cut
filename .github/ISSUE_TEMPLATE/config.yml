@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Report privately by e-mail / Privat per E-Mail melden
-    url: mailto:support@digital-kesim.com
-    about: Fault reports and questions that should not be public / Fehlerberichte und Fragen, die nicht öffentlich sein sollen
+    url: https://github.com/Digital-Kesim/capture-cut#report-a-problem
+    about: Send fault reports and questions to support@digital-kesim.com – only we see them / Fehlerberichte und Fragen an support@digital-kesim.com – nur wir sehen sie
   - name: Licence for companies / Lizenz für Firmen
     url: https://www.digital-kesim.com
     about: Enquiries about a company licence / Anfragen zu einer Firmenlizenz
